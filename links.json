@@ -1,0 +1,53 @@
+{
+    "links": [
+        {
+            "title": "1. Главная ",
+            "href": "https://khlebanton.github.io/omiplat/"
+        },
+        {
+            "title": "2. Интернет",
+            "href": "https://khlebanton.github.io/omiplat/internet.html"
+        },
+        {
+            "title": "3. Интернет + тв ",
+            "href": "https://khlebanton.github.io/omiplat/tv.html"
+        },
+        {
+            "title": "4. Кешбек",
+            "href": "https://khlebanton.github.io/omiplat/cashback.html"
+        },
+        {
+            "title": "5. news",
+            "href": "https://khlebanton.github.io/omiplat/news.html"
+        },
+        {
+            "title": "6. news-single",
+            "href": "https://khlebanton.github.io/omiplat/news-single.html"
+        },
+        {
+            "title": "7. plain-page",
+            "href": "https://khlebanton.github.io/omiplat/plain-page.html"
+        },
+        {
+            "title": "8. о нас",
+            "href": "https://khlebanton.github.io/omiplat/about.html"
+        },
+        {
+            "title": "9. docs",
+            "href": "https://khlebanton.github.io/omiplat/docs.html"
+        },
+        {
+            "title": "10. vacancies",
+            "href": "https://khlebanton.github.io/omiplat/vacancies.html"
+        },
+        {
+            "title": "11. for business",
+            "href": "https://khlebanton.github.io/omiplat/busines.html"
+        },
+        {
+            "title": "12. 404",
+            "href": "https://khlebanton.github.io/omiplat/404.html"
+        }
+     
+    ]
+}
